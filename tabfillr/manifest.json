@@ -6,7 +6,7 @@
     "description": "Allows autocompleting data across all pages in a Google Sheets document.",
 
     "icons": {
-        "48": "icons/icon48.png"
+        "48": "icons/48x48icon.png"
     },
 
     "browser_specific_settings": {

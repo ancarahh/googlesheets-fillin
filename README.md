@@ -1,4 +1,4 @@
-# googlesheets-fillin
+# Sheets Tabfill+
 # Frictionless Autocomplete for Google Sheets:
 A small project to be able to autocomplete data across multiple sheets in one Google Sheets document to save time.
 

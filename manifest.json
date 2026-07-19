@@ -1,0 +1,27 @@
+{
+    "manifest_version": 3,
+    "name": "tabfillr",
+    "version": "1.0",
+
+    "description": "Allows autocompleting data across all pages in a Google Sheets document.",
+
+    "icons": {
+        "48": "icons/icon48.png"
+    },
+
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "sheetstabfill@ancarahh.dev",
+            "data_collection_permissions": {
+                "required": ["none"]
+            }
+        }
+    },
+
+    "content_scripts": [
+        {
+            "matches": ["https://docs.google.com/spreadsheets/d/*"],
+            "js": ["tabfillr.js"]
+        }
+    ]
+}
